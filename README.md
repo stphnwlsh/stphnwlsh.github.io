@@ -1,6 +1,10 @@
-# stphnwlsh.github.io
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/images/banner-navy-1280x320.png">
+  <img src="./.github/images/banner-paper-1280x320.png" alt="Stephen Walsh, online. Who I am, what I make and where to find me." width="100%">
+</picture>
 
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/stphnwlsh/stphnwlsh.github.io/github-pages.yml?label=Build%20Pipeline&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/stphnwlsh.github.io/actions/workflows/github-pages.yml)
+[![Build Pipeline](https://img.shields.io/github/actions/workflow/status/stphnwlsh/stphnwlsh.github.io/github-pages.yml?branch=main&label=Build%20Pipeline&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/stphnwlsh.github.io/actions/workflows/github-pages.yml)
+[![License](https://img.shields.io/github/license/stphnwlsh/stphnwlsh.github.io?label=License&style=for-the-badge)](LICENSE.md)
 
 My corner of the internet: one page that says who I am, shows off the [Lean Mean Clean Apps](https://leanmeanclean.dev) templates, points at the things I've written and tells you where else to find me. It lives at [stphnwlsh.dev](https://stphnwlsh.dev).
 
