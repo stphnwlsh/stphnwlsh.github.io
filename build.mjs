@@ -173,7 +173,7 @@ ${css}
         <h2 id="templates-title"><a href="${site.lmca.url}" ${ext}>Lean Mean Clean Apps</a></h2>
       </div>
       <p class="lede">${esc(site.lmca.intro)}</p>
-      <p class="lede trust">${esc(site.lmca.trust.before)}<a href="${site.lmca.nuget}" ${ext}>${esc(site.lmca.trust.nuget)}</a>${esc(site.lmca.trust.middle)}<a href="${site.lmca.github}" ${ext}>${esc(site.lmca.trust.github)}</a>${esc(site.lmca.trust.after)}</p>
+      <p class="lede trust">${esc(site.lmca.trust.before)}<a href="${site.lmca.nuget}" ${ext}>${esc(site.lmca.trust.nuget)}</a>${esc(site.lmca.trust.middle)}<a href="${site.lmca.trust.libraryUrl}" ${ext}>${esc(site.lmca.trust.library)}</a>${esc(site.lmca.trust.libraryAbout)}<a href="${site.lmca.github}" ${ext}>${esc(site.lmca.trust.github)}</a>${esc(site.lmca.trust.after)}</p>
       <ul class="grid templates">${templates}
       </ul>
       <p class="lede sponsor">${esc(site.lmca.sponsor.before)}<a href="${site.lmca.sponsor.url}" ${ext}>${esc(site.lmca.sponsor.link)}</a>${esc(site.lmca.sponsor.after)}</p>
@@ -251,7 +251,7 @@ ${site.about.join('\n\n')}
 
 ## Lean Mean Clean Apps
 
-${site.lmca.intro} ${site.lmca.trust.before}NuGet${site.lmca.trust.middle}GitHub${site.lmca.trust.after}
+${site.lmca.intro} ${site.lmca.trust.before}NuGet${site.lmca.trust.middle}[${site.lmca.trust.library}](${site.lmca.trust.libraryUrl})${site.lmca.trust.libraryAbout}GitHub${site.lmca.trust.after}
 
 - [Lean Mean Clean Apps docs](${site.lmca.url}/): every template's docs, plus an llms.txt of their own
 ${site.lmca.templates.map(t => `- [${t.name}](${t.docs}): ${t.builds}. \`dotnet new install ${t.package}\`, source on [GitHub](${t.repo})`).join('\n')}
