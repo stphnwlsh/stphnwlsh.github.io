@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/images/banner-navy-1280x320.png">
-  <img src="./.github/images/banner-paper-1280x320.png" alt="Stephen Walsh, online. Who I am, what I make and where to find me." width="100%">
-</picture>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/images/banner-navy-1280x320.png">
+    <img src="./.github/images/banner-paper-1280x320.png" alt="Stephen Walsh, online. Who I am, what I make and where to find me." width="100%">
+  </picture>
+</p>
 
 [![Build Pipeline](https://img.shields.io/github/actions/workflow/status/stphnwlsh/stphnwlsh.github.io/github-pages.yml?branch=main&label=Build%20Pipeline&logo=github&style=for-the-badge)](https://github.com/stphnwlsh/stphnwlsh.github.io/actions/workflows/github-pages.yml)
 [![License](https://img.shields.io/github/license/stphnwlsh/stphnwlsh.github.io?label=License&style=for-the-badge)](LICENSE.md)
